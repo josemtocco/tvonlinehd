@@ -1,5 +1,5 @@
 ======================================================================
- TV Online HD -> M3U  |  29/11/2026 14:40:03
+ TV Online HD -> M3U  |  29/11/2026 23:25:33
 ======================================================================
 [1/5] Baixando a pagina inicial...
 [2/5] Lendo as categorias do site...
@@ -12,63 +12,65 @@
       400/580 consultados...
       500/580 consultados...
       580/580 consultados...
-      canais com link resolvido: 408 de 580
+      canais com link resolvido: 547 de 580
       canais no catalogo: 580
-      canais com link direto .m3u8: 408
+      canais com link direto .m3u8: 547
 
-[4/5] Validando transmissões (atualizacao #17)...
+[4/5] Validando transmissões (atualizacao #18)...
       ffprobe disponível: sim
-      50/408 testados (0s)
-      100/408 testados (2s)
-      150/408 testados (7s)
-      200/408 testados (11s)
-      250/408 testados (17s)
-      300/408 testados (24s)
-      350/408 testados (29s)
-      400/408 testados (35s)
-      408/408 testados (40s)
+      50/547 testados (0s)
+      100/547 testados (0s)
+      150/547 testados (0s)
+      200/547 testados (3s)
+      250/547 testados (7s)
+      300/547 testados (11s)
+      350/547 testados (15s)
+      400/547 testados (22s)
+      450/547 testados (27s)
+      500/547 testados (31s)
+      547/547 testados (44s)
 
 [5/5] Lista gerada
 ----------------------------------------------------------------------
 Canais no site .............: 580
-Com link direto ...........: 408
-TOCANDO (na lista) ........: 273
-Em falha (mantidos) .......: 13  (removidos após 6 falhas)
-Removidos nesta rodada ....: 122
+Com link direto ...........: 547
+TOCANDO (na lista) ........: 316
+Em falha (mantidos) .......: 12  (removidos após 6 falhas)
+Removidos nesta rodada ....: 219
 Novos canais ..............: 0
 Fora do site (limpo) ......: 0
-Total na lista ............: 286 canais
+Total na lista ............: 328 canais
 ----------------------------------------------------------------------
 Canais por categoria:
-   Esportes               14
+   Esportes               20
    Infantil               18
-   Documentários           2
+   Documentários           6
    Filmes e Séries        43
-   Notícias               19
-   Abertos                21
-   Variedades            169
+   Notícias               18
+   Abertos                51
+   Variedades            172
 ----------------------------------------------------------------------
 Removidos após 6 falhas:
    - 24h chaves
+   - 24h dragon ball z
+   - 24h friends
    - 24h naruto clássico
+   - 24h os simpsons
    - 24h pica pau
    - 24h todo mundo odeia o cris
    - a fazenda 18 - 1
+   - a fazenda 18 - 2
    - a fazenda 18 - 3
    - a fazenda 18 - 4
+   - a fazenda 18 - 5
+   - ae
    - amazon prime
    - amazon prime 02
    - amc
-   - amc séries
+   - animal planet
+   - aparecida
    - tv aparecida
-   - apple tv 02
-   - apple tv 04
-   - band news
-   - canal goat
-   - canção nova
-   - cartoonito
-   - cazetv 2
-   - combate
+   - apple tv 01
 ----------------------------------------------------------------------
-Arquivo: tvonlinehd.m3u  (286 canais)
-Tempo total: 85s
+Arquivo: tvonlinehd.m3u  (328 canais)
+Tempo total: 133s
