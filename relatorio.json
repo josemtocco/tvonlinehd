@@ -1,35 +1,76 @@
 {
- "gerado_em": "2026-11-17T01:14:07Z",
- "atualizacao": 16,
+ "gerado_em": "2026-11-29T14:41:28Z",
+ "atualizacao": 17,
  "limite_falhas": 6,
  "catalogo_site": 580,
- "com_link": 334,
- "na_lista": 219,
- "tocando": 216,
- "em_falha": 3,
- "removidos": 115,
+ "com_link": 408,
+ "na_lista": 286,
+ "tocando": 273,
+ "em_falha": 13,
+ "removidos": 122,
  "novos": 0,
  "fora_do_site": 0,
  "por_categoria": {
-  "Esportes": 15,
-  "Infantil": 16,
-  "Filmes e Séries": 35,
-  "Notícias": 17,
-  "Abertos": 25,
-  "Variedades": 111
+  "Esportes": 14,
+  "Infantil": 18,
+  "Documentários": 2,
+  "Filmes e Séries": 43,
+  "Notícias": 19,
+  "Abertos": 21,
+  "Variedades": 169
  },
  "detalhes_falha": [
   {
+   "nome": "channel 1",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "alma gospel tv",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "tv clássicos ao vivo",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "cinebrasil tv",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "anime channel tv",
+   "motivo": "HTTP 404"
+  },
+  {
    "nome": "ia channel",
-   "motivo": "não é manifesto HLS"
+   "motivo": "HTTP 404"
   },
   {
-   "nome": "braziliantimes",
-   "motivo": "HTTP 500"
+   "nome": "alma gospel",
+   "motivo": "HTTP 404"
   },
   {
-   "nome": "rádio sines",
-   "motivo": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/pl"
+   "nome": "rede vivax tv",
+   "motivo": "HTTP 503"
+  },
+  {
+   "nome": "tv notícias agrícolas",
+   "motivo": "https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagrico"
+  },
+  {
+   "nome": "tudo e viagem",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "tv mega brasil",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "tv metropoles",
+   "motivo": "HTTP 403"
+  },
+  {
+   "nome": "o sertão é notícia",
+   "motivo": "HTTP 404"
   }
  ]
 }
