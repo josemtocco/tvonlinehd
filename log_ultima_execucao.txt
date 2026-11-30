@@ -1,8 +1,7 @@
 ======================================================================
- TV Online HD -> M3U  |  30/11/2026 04:47:23
+ TV Online HD -> M3U  |  30/11/2026 17:35:59
 ======================================================================
 [1/5] Baixando a pagina inicial...
-      tentativa 1 falhou: Falha ao baixar https://www.tvonlinehd.app.br/ (HTTP 508)
 [2/5] Lendo as categorias do site...
       categorias encontradas: Esportes, Infantil, Documentários, Filmes e Séries, Notícias, Abertos, Variedades
       cards de canal na home: 580
@@ -13,64 +12,59 @@
       400/580 consultados...
       500/580 consultados...
       580/580 consultados...
-      canais com link resolvido: 459 de 580
+      canais com link resolvido: 245 de 580
       canais no catalogo: 580
-      canais com link direto .m3u8: 459
+      canais com link direto .m3u8: 245
 
-[4/5] Validando transmissões (atualizacao #19)...
+[4/5] Validando transmissões (atualizacao #20)...
       ffprobe disponível: sim
-      50/459 testados (0s)
-      100/459 testados (0s)
-      150/459 testados (3s)
-      200/459 testados (6s)
-      250/459 testados (10s)
-      300/459 testados (13s)
-      350/459 testados (18s)
-      400/459 testados (23s)
-      450/459 testados (28s)
-      459/459 testados (34s)
+      50/245 testados (1s)
+      100/245 testados (6s)
+      150/245 testados (14s)
+      200/245 testados (21s)
+      245/245 testados (32s)
 
 [5/5] Lista gerada
 ----------------------------------------------------------------------
 Canais no site .............: 580
-Com link direto ...........: 459
-TOCANDO (na lista) ........: 277
-Em falha (mantidos) .......: 13  (removidos após 6 falhas)
-Removidos nesta rodada ....: 169
+Com link direto ...........: 245
+TOCANDO (na lista) ........: 170
+Em falha (mantidos) .......: 8  (removidos após 6 falhas)
+Removidos nesta rodada ....: 67
 Novos canais ..............: 0
 Fora do site (limpo) ......: 0
-Total na lista ............: 290 canais
+Total na lista ............: 178 canais
 ----------------------------------------------------------------------
 Canais por categoria:
-   Esportes               19
-   Infantil               17
-   Documentários           6
-   Filmes e Séries        36
-   Notícias               15
-   Abertos                50
-   Variedades            147
+   Esportes                8
+   Infantil               11
+   Documentários           3
+   Filmes e Séries        24
+   Notícias               12
+   Abertos                15
+   Variedades            105
 ----------------------------------------------------------------------
 Removidos após 6 falhas:
-   - 24h chaves
    - 24h todo mundo odeia o cris
    - a fazenda 18 - 4
-   - ae
-   - amazon prime
-   - amazon prime 02
-   - amc séries
-   - aparecida
-   - tv aparecida
-   - apple tv 01
-   - apple tv 03
-   - apple tv 05
-   - apple tv 06
    - axn
-   - band rj
-   - band sp
+   - band news
    - canal goat
-   - canal off
-   - canção nova
-   - cartoonito
+   - cartoon network
+   - cazetv 1
+   - dazn
+   - discovery h&h
+   - discovery id
+   - discovery turbo
+   - disney plus 3
+   - espn 3
+   - espn 5
+   - globo am
+   - globoplay novelas
+   - globo pb
+   - globo sp
+   - hbo plus
+   - hbo signature
 ----------------------------------------------------------------------
-Arquivo: tvonlinehd.m3u  (290 canais)
-Tempo total: 61s
+Arquivo: tvonlinehd.m3u  (178 canais)
+Tempo total: 71s
