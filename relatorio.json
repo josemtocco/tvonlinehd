@@ -1,27 +1,31 @@
 {
- "gerado_em": "2026-11-30T17:37:11Z",
- "atualizacao": 20,
+ "gerado_em": "2026-12-01T08:00:58Z",
+ "atualizacao": 21,
  "limite_falhas": 6,
  "catalogo_site": 580,
- "com_link": 245,
- "na_lista": 178,
- "tocando": 170,
- "em_falha": 8,
- "removidos": 67,
+ "com_link": 580,
+ "na_lista": 338,
+ "tocando": 325,
+ "em_falha": 13,
+ "removidos": 242,
  "novos": 0,
  "fora_do_site": 0,
  "por_categoria": {
-  "Esportes": 8,
-  "Infantil": 11,
-  "Documentários": 3,
-  "Filmes e Séries": 24,
-  "Notícias": 12,
-  "Abertos": 15,
-  "Variedades": 105
+  "Esportes": 20,
+  "Infantil": 18,
+  "Documentários": 6,
+  "Filmes e Séries": 43,
+  "Notícias": 19,
+  "Abertos": 54,
+  "Variedades": 178
  },
  "detalhes_falha": [
   {
-   "nome": "araruna",
+   "nome": "channel 1",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "rede super",
    "motivo": "HTTP 404"
   },
   {
@@ -29,8 +33,20 @@
    "motivo": "HTTP 404"
   },
   {
+   "nome": "tv clássicos ao vivo",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "cinebrasil tv",
+   "motivo": "HTTP 404"
+  },
+  {
    "nome": "anime channel tv",
    "motivo": "HTTP 404"
+  },
+  {
+   "nome": "reviva tv",
+   "motivo": "HTTP sem resposta"
   },
   {
    "nome": "alma gospel",
@@ -39,6 +55,10 @@
   {
    "nome": "rádio sines",
    "motivo": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/pl"
+  },
+  {
+   "nome": "tudo e viagem",
+   "motivo": "HTTP 404"
   },
   {
    "nome": "tv mega brasil",
